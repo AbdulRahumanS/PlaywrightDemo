@@ -1,0 +1,15 @@
+{
+    "username": "mukesh@gmail.com",
+    "password": "admin@123",
+    "Name": "Abdul",
+    "Interest": ["Playwright","Cypress","java"],
+    "Gender":"Male",
+    "Address":
+    {
+        "Street":"123 Main St",
+        "City":"Chennai",
+        "Zip":"600075"
+    }
+
+    
+}
